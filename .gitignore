@@ -1,0 +1,8 @@
+node_modules
+dist
+server/db.json
+.claude
+.vscode
+.idea
+*.log
+*.docx
